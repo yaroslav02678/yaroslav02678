@@ -1,5 +1,6 @@
 ## Hi there 👋
 
+[![Yaroslav Gerasimchuk profile views](https://u8views.com/api/v1/github/profiles/152793605/views/day-week-month-total-count.svg)](https://u8views.com/github/yaroslav02678)
 <!--
 **yaroslav02678/yaroslav02678** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
